@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+checkpoints/
+Hygielia_1.0/
+.idea/
+.DS_Store
+*.pyc
